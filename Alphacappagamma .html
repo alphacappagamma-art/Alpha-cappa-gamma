@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alpha Cappa Gamma | Outdoor & Property Solutions</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Montserrat,sans-serif;
+}
+
+body{
+background:#111;
+color:white;
+line-height:1.6;
+}
+
+header{
+background:linear-gradient(135deg,#0d6b3b,#1b1b1b);
+padding:20px 10%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+font-size:30px;
+font-weight:800;
+color:#FFD700;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+font-weight:600;
+transition:.3s;
+}
+
+nav a:hover{
+color:#FFD700;
+}
+
+.hero{
+height:90vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+background:url("https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1600&q=80") center/cover;
+position:relative;
+}
+
+.hero::before{
+content:'';
+position:absolute;
+inset:0;
+background:rgba(0,0,0,.6);
+}
+
+.hero-content{
+position:relative;
+max-width:850px;
+padding:20px;
+}
+
+.hero h1{
+font-size:60px;
+margin-bottom:20px;
+}
+
+.hero span{
+color:#FFD700;
+}
+
+.hero p{
+font-size:22px;
+margin-bottom:35px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+background:#FFD700;
+color:#111;
+font-weight:700;
+border-radius:40px;
+text-decoration:none;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+section{
+padding:80px 10%;
+}
+
+.title{
+font-size:40px;
+text-align:center;
+margin-bottom:50px;
+color:#FFD700;
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.card{
+background:#1d1d1d;
+padding:30px;
+border-radius:15px;
+transition:.3s;
+border:2px solid transparent;
+}
+
+.card:hover{
+transform:translateY(-10px);
+border-color:#FFD700;
+}
+
+.card h3{
+margin-bottom:15px;
+font-size:24px;
+color:#FFD700;
+}
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:50px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:15px;
+}
+
+.contact{
+background:#0d6b3b;
+border-radius:20px;
+padding:50px;
+}
+
+form{
+display:grid;
+gap:20px;
+}
+
+input,textarea{
+padding:15px;
+border:none;
+border-radius:10px;
+font-size:16px;
+}
+
+textarea{
+height:140px;
+resize:none;
+}
+
+button{
+padding:15px;
+border:none;
+background:#FFD700;
+font-weight:bold;
+font-size:18px;
+cursor:pointer;
+border-radius:10px;
+}
+
+footer{
+background:#000;
+padding:30px;
+text-align:center;
+}
+
+@media(max-width:900px){
+
+.hero h1{
+font-size:42px;
+}
+
+.about{
+grid-template-columns:1fr;
+}
+
+nav{
+display:none;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+Alpha Cappa Gamma
+</div>
+
+<nav>
+<a href="#services">Services</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Professional Property Solutions by <span>Alpha Cappa Gamma</span></h1>
+
+<p>
+Reliable. Affordable. Fast.
+Serving residential and commercial customers with expert outdoor and repair services.
+</p>
+
+<a href="#contact" class="btn">Get A Free Estimate</a>
+
+</div>
+
+</section>
+
+<section id="services">
+
+<h2 class="title">
+Our Services
+</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>🌳 Tree Trimming</h3>
+<p>
+Safe tree pruning, branch removal, storm preparation, and maintenance to keep your property beautiful.
+</p>
+</div>
+
+<div class="card">
+<h3>🪓 Tree Removal</h3>
+<p>
+Hazardous tree removal, fallen tree cleanup, stump assistance, and emergency services.
+</p>
+</div>
+
+<div class="card">
+<h3>🪵 Fence Repair</h3>
+<p>
+Fast fence repairs, gate adjustments, broken post replacement, and wood or metal fencing fixes.
+</p>
+</div>
+
+<div class="card">
+<h3>⚡ Laser Welding Solutions</h3>
+<p>
+Precision laser welding for metal repairs, fabrication, restoration, and custom projects.
+</p>
+</div>
+
+<div class="card">
+<h3>🌿 Yard Cleanup & Transformation</h3>
+<p>
+Brush removal, landscaping cleanup, overgrown yard restoration, mulching, and curb appeal improvements.
+</p>
+</div>
+
+<div class="card">
+<h3>🐾 Pet Waste Management</h3>
+<p>
+Scheduled pet waste removal to keep your yard clean, sanitary, and enjoyable.
+</p>
+</div>
+
+<div class="card">
+<h3>🚛 Junk Removal</h3>
+<p>
+Garage cleanouts, debris hauling, furniture removal, construction cleanup, and property cleanouts.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<div class="about">
+
+<div>
+
+<h2 class="title" style="text-align:left;">
+Why Choose Us?
+</h2>
+
+<p>
+
+Alpha Cappa Gamma provides dependable property maintenance and specialty repair services with integrity, professionalism, and attention to detail.
+
+Whether it's removing dangerous trees, restoring your yard, repairing fencing, precision laser welding, or hauling away unwanted junk, we treat every property like it's our own.
+
+</p>
+
+<br>
+
+<a href="#contact" class="btn">
+Request Service
+</a>
+
+</div>
+
+<div>
+
+<img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=900&q=80">
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<div class="contact">
+
+<h2 class="title">
+Request a Free Quote
+</h2>
+
+<form>
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Email">
+
+<input type="tel" placeholder="Phone Number">
+
+<textarea placeholder="Tell us about your project"></textarea>
+
+<button>
+Submit Request
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2>Alpha Cappa Gamma</h2>
+
+<p>
+Professional Outdoor Services • Fence Repair • Laser Welding • Junk Removal
+</p>
+
+<p>
+© 2026 Alpha Cappa Gamma. All Rights Reserved.
+</p>
+
+</footer>
+
+</body>
+</html>
